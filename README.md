@@ -143,7 +143,7 @@ Prefer to run your own source (own URL, own update schedule)? Fork and host it i
 
 | Version | Build | Date | Size | Download |
 |---|---|---|---|---|
-| 2.1.4 | 29 | 2026-12-07 | 84 MB | [IPA](https://dl.strem.io/apple/2.1.4b29/ios/stremio_iOS.ipa) |
+| 2.1.4 | 29 | 2026-12-09 | 84 MB | [IPA](https://dl.strem.io/apple/2.1.4b29/ios/stremio_iOS.ipa) |
 | 2.1.3 | 28 | 2026-11-24 | 84 MB | [IPA](https://dl.strem.io/apple/2.1.3b28/ios/stremio_iOS.ipa) |
 | 2.1.2 | 27 | 2026-11-18 | 84 MB | [IPA](https://dl.strem.io/apple/2.1.2b27/ios/stremio_iOS.ipa) |
 | 2.1.1 | 25 | 2026-11-02 | 80 MB | [IPA](https://dl.strem.io/apple/2.1.1b25/ios/stremio_iOS.ipa) |
@@ -167,7 +167,7 @@ Prefer to run your own source (own URL, own update schedule)? Fork and host it i
 
 | Version | Build | Date | Size | Download |
 |---|---|---|---|---|
-| 2.1.4 | 29 | 2026-12-07 | 74 MB | [IPA](https://dl.strem.io/apple/2.1.4b29/tvos/stremio_tvOS.ipa) |
+| 2.1.4 | 29 | 2026-12-09 | 74 MB | [IPA](https://dl.strem.io/apple/2.1.4b29/tvos/stremio_tvOS.ipa) |
 | 2.1.3 | 28 | 2026-11-24 | 74 MB | [IPA](https://dl.strem.io/apple/2.1.3b28/tvos/stremio_tvOS.ipa) |
 | 2.1.2 | 27 | 2026-11-18 | 74 MB | [IPA](https://dl.strem.io/apple/2.1.2b27/tvos/stremio_tvOS.ipa) |
 | 2.1.1 | 25 | 2026-11-02 | 71 MB | [IPA](https://dl.strem.io/apple/2.1.1b25/tvos/stremio_tvOS.ipa) |

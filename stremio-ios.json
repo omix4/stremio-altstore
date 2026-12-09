@@ -63,8 +63,8 @@
         "privacy": {}
       },
       "version": "2.1.4",
-      "versionDate": "2026-12-07",
-      "versionDescription": "Stremio 2.1.4 (build 29).",
+      "versionDate": "2026-12-09",
+      "versionDescription": "Features\n\n- Added subtitle Auto Sync in the player to automatically align subtitle timing with the video.\n- Added instant title suggestions and recent search history to Search.\n- Redesigned the Downloads page with updated filters, cards, progress controls, and Liquid Glass styling on supported systems.\n- Added a configurable Profile Lock timeout setting for master profiles.\n- Updated iOS add-on discovery to use the shared community add-on catalog.",
       "downloadURL": "https://dl.strem.io/apple/2.1.4b29/ios/stremio_iOS.ipa",
       "size": 88270094,
       "minOSVersion": "15.0",
@@ -72,8 +72,8 @@
         {
           "version": "2.1.4",
           "buildVersion": "29",
-          "date": "2026-12-07",
-          "localizedDescription": "Stremio 2.1.4 (build 29).",
+          "date": "2026-12-09",
+          "localizedDescription": "Features\n\n- Added subtitle Auto Sync in the player to automatically align subtitle timing with the video.\n- Added instant title suggestions and recent search history to Search.\n- Redesigned the Downloads page with updated filters, cards, progress controls, and Liquid Glass styling on supported systems.\n- Added a configurable Profile Lock timeout setting for master profiles.\n- Updated iOS add-on discovery to use the shared community add-on catalog.",
           "downloadURL": "https://dl.strem.io/apple/2.1.4b29/ios/stremio_iOS.ipa",
           "size": 88270094,
           "sha256": "9112e942a4ab493586941fd6e3b5a642655e2fd762b01101b09b902cec18251c",
